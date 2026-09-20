@@ -1,0 +1,6 @@
+user_id,client_name,asset_name,asset_type,units,unit_price_inr,current_value_inr
+U010,Rahul Mehta,HDFC Bank,Stock,50,1700,85000
+U010,Rahul Mehta,Nifty Index Fund,Mutual Fund,200,180,36000
+U010,Rahul Mehta,SGB 2034,Gold,6,8200,49200
+U010,Rahul Mehta,Corporate Bond Fund,Bond,300,120,36000
+U010,Rahul Mehta,Liquid Fund,Cash,1,68799,68799

@@ -1,0 +1,9 @@
+user_id,client_name,asset_name,asset_type,units,unit_price_inr,current_value_inr
+U002,Ananya Rao,RELIANCE,Stock,50,1450,72500
+U002,Ananya Rao,NIFTY 50 ETF,ETF,120,260,31200
+U002,Ananya Rao,Axis Small Cap Fund,Mutual Fund,300,110,33000
+U002,Ananya Rao,US Nasdaq ETF,International ETF,40,920,36800
+U002,Ananya Rao,Government Bond 2035,Bond,150,102,15300
+U002,Ananya Rao,SGB 2033,Gold,8,8050,64400
+U002,Ananya Rao,Emergency Fund,Cash,1,50000,50000
+U002,Ananya Rao,Bitcoin ETF,Alternative,10,4200,42000

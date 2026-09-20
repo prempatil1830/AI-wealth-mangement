@@ -1,0 +1,7 @@
+user_id,client_name,asset_name,asset_type,units,unit_price_inr,current_value_inr
+U001,Prem Patil,INFY,Stock,25,1600,40000
+U001,Prem Patil,TCS,Stock,10,3500,35000
+U001,Prem Patil,HDFC Balanced Advantage Fund,Mutual Fund,150,220,33000
+U001,Prem Patil,SGB 2032,Gold,5,7800,39000
+U001,Prem Patil,ICICI Pru Corporate Bond Fund,Bond,200,165,33000
+U001,Prem Patil,Savings Account,Cash,1,25000,25000

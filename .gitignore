@@ -1,0 +1,33 @@
+# Environment variables
+.env
+.env.*
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Node dependencies and build
+node_modules/
+dist/
+.env.local
+.env.production
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and debug files
+*.log
+error.txt
+mypy_out.txt
+test_res.txt
+.vscode/
